@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+.container {
+    width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+.description {
+    font-size: 14px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.click {
+    margin-top: 10px;
+}
+
+.start-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: #6aa9e9;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    margin-top: 30px;
+}
+
+.tab {
+    flex: 1;
+    padding: 10px;
+    background: #ddd;
+    border: 1px solid #aaa;
+}
+
+.tab.active {
+    background: #6aa9e9;
+    color: white;
+}
+
+/* Form */
+.form-box {
+    border: 1px solid #aaa;
+    padding: 20px;
+}
+
+.form-step {
+    display: none;
+    text-align: left;
+}
+
+.form-step.active {
+    display: block;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 6px;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.back {
+    background: #0b3c5d;
+    color: white;
+}
+
+.next, .submit {
+    background: #0b3c5d;
+    color: white;
+}
