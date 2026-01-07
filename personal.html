@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 2: Personal Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tabs">
+        <div class="tab completed">Step 1: Account</div>
+        <div class="tab active">Step 2: Personal Details</div>
+        <div class="tab">Step 3: Your Review</div>
+    </div>
+
+    <form action="review.html">
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" placeholder="Enter First Name">
+
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" placeholder="Enter Last Name">
+
+            <label>CNIC:</label>
+            
+            <div class="cnic-container">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <span>-</span>
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <input type="text" class="cnic-box" maxlength="1">
+                <span>-</span>
+                <input type="text" class="cnic-box" maxlength="1">
+            </div>
+
+            <label for="social">Social Link:</label>
+            <input type="text" id="social" name="social" placeholder="Enter Facebook/Linkedin profile link">
+
+            <div class="btn-row">
+                <button type="button" class="nav-btn" onclick="location.href='account.html'">Back</button>
+                <button type="submit" class="nav-btn">Next</button>
+            </div>
+        </fieldset>
+    </form>
+
+</body>
+</html>

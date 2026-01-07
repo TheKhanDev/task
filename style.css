@@ -1,101 +1,99 @@
+/* Shared Global Styles */
 body {
-    font-family: Arial, sans-serif;
-    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    background-color: #f9f9f9;
 }
 
-.container {
-    width: 700px;
-    margin: auto;
-    text-align: center;
-}
-
-.description {
-    font-size: 14px;
-}
-
-ul {
-    list-style: none;
-    padding: 0;
-}
-
-.click {
-    margin-top: 10px;
-}
-
-.start-btn {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    border: none;
-    background: #6aa9e9;
-    color: white;
-    font-size: 30px;
-    cursor: pointer;
-}
-
-/* Tabs */
+/* Multi-Step Tabs */
 .tabs {
     display: flex;
-    margin-top: 30px;
+    width: 650px;
+    background-color: #cccccc;
+    margin-bottom: 40px;
+    border: 1px solid #999;
 }
 
 .tab {
     flex: 1;
-    padding: 10px;
-    background: #ddd;
-    border: 1px solid #aaa;
+    padding: 15px;
+    text-align: center;
+    font-size: 16px;
+    border-right: 1px solid #fff;
+    color: #333;
 }
 
-.tab.active {
-    background: #6aa9e9;
-    color: white;
+.tab.active { background-color: #72a1e5; color: white; }    /* Blue for current */
+.tab.completed { background-color: #c2e0b1; color: #333; } /* Green for finished */
+
+/* Form Fieldset Styling (Matches Account Style) */
+fieldset {
+    width: 600px;
+    border: 1px solid #999;
+    padding: 25px;
+    background-color: white;
 }
 
-/* Form */
-.form-box {
-    border: 1px solid #aaa;
-    padding: 20px;
-}
-
-.form-step {
-    display: none;
-    text-align: left;
-}
-
-.form-step.active {
-    display: block;
+legend {
+    font-size: 1.2rem;
+    padding: 0 10px;
+    font-weight: bold;
 }
 
 label {
     display: block;
-    margin-top: 10px;
+    font-weight: bold;
+    margin: 15px 0 5px;
+    font-size: 16px;
 }
 
-input, textarea {
-    width: 100%;
-    padding: 6px;
+input[type="text"], 
+input[type="password"], 
+select, 
+textarea {
+    width: 96%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    color: #555;
+    border-radius: 3px;
 }
 
-/* Buttons */
-.buttons {
-    margin-top: 20px;
+/* CNIC Input Logic */
+.cnic-container {
     display: flex;
-    justify-content: space-between;
+    align-items: center;
+    gap: 3px;
 }
 
-button {
-    padding: 8px 15px;
-    border-radius: 20px;
+.cnic-box {
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+/* Dark Blue Navigation Buttons */
+.btn-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.nav-btn {
+    background-color: #0b416b;
+    color: white;
     border: none;
+    border-radius: 25px;
+    padding: 10px 30px;
     cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-.back {
-    background: #0b3c5d;
-    color: white;
-}
-
-.next, .submit {
-    background: #0b3c5d;
-    color: white;
+.nav-btn:hover {
+    background-color: #115a94;
 }

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 3: Your Review</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tabs">
+        <div class="tab completed">Step 1: Account</div>
+        <div class="tab completed">Step 2: Personal Details</div>
+        <div class="tab active">Step 3: Your Review</div>
+    </div>
+
+    <form action="index.html" onsubmit="alert('Form Submitted Successfully! Returning to Home.');">
+        <fieldset>
+            <legend>Your Review:</legend>
+
+            <label for="source">How did you hear about us?</label>
+            <select id="source" name="source">
+                <option value="">Select your option</option>
+                <option value="social">Social Media</option>
+                <option value="friend">From a Friend</option>
+                <option value="ads">Advertisement</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label>Would you visit again?</label>
+            <div style="margin-top: 5px;">
+                <input type="radio" id="yes" name="visit" value="yes">
+                <label for="yes" style="display:inline; font-weight:normal;">Yes</label>
+                
+                <input type="radio" id="no" name="visit" value="no">
+                <label for="no" style="display:inline; font-weight:normal;">No</label>
+                
+                <input type="radio" id="maybe" name="visit" value="maybe">
+                <label for="maybe" style="display:inline; font-weight:normal;">Maybe</label>
+            </div>
+
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="5" placeholder="Enter your comments here..."></textarea>
+
+            <label for="file-upload">Documents:</label>
+            <input type="file" id="file-upload" name="documents">
+
+            <div style="margin-top: 15px;">
+                <input type="checkbox" id="updates" name="updates" checked>
+                <label for="updates" style="display:inline; font-weight:normal;">Sign me up for email updates</label>
+            </div>
+
+            <div class="btn-row">
+                <button type="button" class="nav-btn" onclick="location.href='personal.html'">Back</button>
+                <button type="submit" class="nav-btn">Submit</button>
+            </div>
+        </fieldset>
+    </form>
+
+</body>
+</html>
